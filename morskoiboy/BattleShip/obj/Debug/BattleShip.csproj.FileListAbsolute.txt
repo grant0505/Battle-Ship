@@ -1,0 +1,20 @@
+C:\Users\Lenovo\Desktop\BattleShip\bin\Debug\BattleShip.exe.config
+C:\Users\Lenovo\Desktop\BattleShip\bin\Debug\BattleShip.exe
+C:\Users\Lenovo\Desktop\BattleShip\bin\Debug\BattleShip.pdb
+C:\Users\Lenovo\Desktop\BattleShip\obj\Debug\BattleShip.csprojAssemblyReference.cache
+C:\Users\Lenovo\Desktop\BattleShip\obj\Debug\BattleShip.Form1.resources
+C:\Users\Lenovo\Desktop\BattleShip\obj\Debug\BattleShip.Properties.Resources.resources
+C:\Users\Lenovo\Desktop\BattleShip\obj\Debug\BattleShip.csproj.GenerateResource.cache
+C:\Users\Lenovo\Desktop\BattleShip\obj\Debug\BattleShip.csproj.CoreCompileInputs.cache
+C:\Users\Lenovo\Desktop\BattleShip\obj\Debug\BattleShip.exe
+C:\Users\Lenovo\Desktop\BattleShip\obj\Debug\BattleShip.pdb
+C:\Users\User\Desktop\Новая папка (2)\BattleShip\bin\Debug\BattleShip.exe.config
+C:\Users\User\Desktop\Новая папка (2)\BattleShip\bin\Debug\BattleShip.exe
+C:\Users\User\Desktop\Новая папка (2)\BattleShip\bin\Debug\BattleShip.pdb
+C:\Users\User\Desktop\Новая папка (2)\BattleShip\obj\Debug\BattleShip.csproj.AssemblyReference.cache
+C:\Users\User\Desktop\Новая папка (2)\BattleShip\obj\Debug\BattleShip.Form1.resources
+C:\Users\User\Desktop\Новая папка (2)\BattleShip\obj\Debug\BattleShip.Properties.Resources.resources
+C:\Users\User\Desktop\Новая папка (2)\BattleShip\obj\Debug\BattleShip.csproj.GenerateResource.cache
+C:\Users\User\Desktop\Новая папка (2)\BattleShip\obj\Debug\BattleShip.csproj.CoreCompileInputs.cache
+C:\Users\User\Desktop\Новая папка (2)\BattleShip\obj\Debug\BattleShip.exe
+C:\Users\User\Desktop\Новая папка (2)\BattleShip\obj\Debug\BattleShip.pdb
